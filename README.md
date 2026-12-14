@@ -19,7 +19,7 @@ Systems administrator (ASIX + DAM) specialising in offensive security. **eJPT ce
 | Active Directory | SMB/LDAP/RPC enumeration, BloodHound, AS-REP Roasting, Kerberoasting, ACL abuse, DCSync, Pass-the-Hash | [Forest report](https://hector423.github.io/writeups/htb/forest.html), [AD lab](https://github.com/Hector423/AD-Security-Assessment-Lab) |
 | Web / API | OWASP Top 10 and WSTG, Burp Suite, authentication and access control testing | [Writeups](https://hector423.github.io/writeups/index.html) |
 | Infrastructure | Nmap, Metasploit, Nessus, Wireshark, Impacket, Responder, privilege escalation, pivoting | [Portfolio](https://hector423.github.io/) |
-| Scripting | Python, PowerShell, Bash; custom tooling with tests (TCP scanner with banner grabbing and JSON output) | Cert Tracker, home lab automation |
+| Scripting | Python, PowerShell, Bash; custom tooling with tests | [portScanner](https://github.com/Hector423/portScanner), Cert Tracker |
 | Reporting | PTES, OWASP, MITRE ATT&CK; technical reports with severity and remediation | [Forest report](https://hector423.github.io/writeups/htb/forest.html) |
 
 ## Certifications
